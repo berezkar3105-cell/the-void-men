@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "charge=0": { "model": "thevoidmen:block/void_altar_0" },
+    "charge=1": { "model": "thevoidmen:block/void_altar_1" },
+    "charge=2": { "model": "thevoidmen:block/void_altar_2" },
+    "charge=3": { "model": "thevoidmen:block/void_altar_3" },
+    "charge=4": { "model": "thevoidmen:block/void_altar_4" }
+  }
+}

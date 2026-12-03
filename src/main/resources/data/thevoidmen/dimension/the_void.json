@@ -1,0 +1,11 @@
+{
+  "type": "thevoidmen:the_void",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "thevoidmen:the_void",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "thevoidmen:void_islands"
+    }
+  }
+}

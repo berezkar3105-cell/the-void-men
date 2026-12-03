@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "VSV",
+    "VVV"
+  ],
+  "key": {
+    "S": {
+      "item": "thevoidmen:void_shard"
+    },
+    "C": {
+      "item": "thevoidmen:void_core"
+    },
+    "V": {
+      "item": "thevoidmen:void_stone"
+    }
+  },
+  "result": {
+    "item": "thevoidmen:void_altar"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:block_column",
+  "config": {
+    "direction": "up",
+    "allowed_placement": {
+      "type": "minecraft:matching_blocks",
+      "blocks": [
+        "minecraft:air"
+      ]
+    },
+    "prioritize_tip": false,
+    "layers": [
+      {
+        "height": {
+          "type": "minecraft:uniform",
+          "value": {
+            "min_inclusive": 3,
+            "max_inclusive": 8
+          }
+        },
+        "provider": {
+          "type": "minecraft:weighted_state_provider",
+          "entries": [
+            {
+              "weight": 5,
+              "data": {
+                "Name": "minecraft:obsidian"
+              }
+            },
+            {
+              "weight": 2,
+              "data": {
+                "Name": "minecraft:crying_obsidian"
+              }
+            },
+            {
+              "weight": 3,
+              "data": {
+                "Name": "thevoidmen:void_stone"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "thevoidmen:block/void_turf_top",
+    "bottom": "thevoidmen:block/void_stone",
+    "side": "thevoidmen:block/void_turf_side"
+  }
+}

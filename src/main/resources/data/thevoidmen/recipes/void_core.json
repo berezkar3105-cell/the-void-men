@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "thevoidmen:void_shard"
+    }
+  },
+  "result": {
+    "item": "thevoidmen:void_core"
+  }
+}

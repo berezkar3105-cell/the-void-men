@@ -1,0 +1,20 @@
+{
+  "creativetab.thevoidmen": "Люди Безодні (The Void Men)",
+  "block.thevoidmen.void_stone": "Камінь Безодні",
+  "block.thevoidmen.void_turf": "Дерен Безодні",
+  "block.thevoidmen.void_crystal": "Кристал Безодні",
+  "block.thevoidmen.void_tendril": "Щупальце Безодні",
+  "block.thevoidmen.void_altar": "Вівтар Повернення",
+  "item.thevoidmen.void_shard": "Уламок Безодні",
+  "item.thevoidmen.void_core": "Ядро Сингулярності",
+  "item.thevoidmen.abyssal_key": "Ключ Безодні",
+  "item.thevoidmen.void_man_spawn_egg": "Яйце призову Людини Безодні",
+  "entity.thevoidmen.void_man": "Людина Безодні",
+  "biome.thevoidmen.void_islands": "Безодня",
+  "message.thevoidmen.entered_void": "Бедроку більше немає... Ти провалився в Безодню.",
+  "message.thevoidmen.returned_overworld": "Розлом розриває простір і повертає тебе у звичайний світ.",
+  "message.thevoidmen.altar_charged": "Вівтар заряджено (%s/%s). Натисни ПКМ при повному заряді для повернення.",
+  "message.thevoidmen.altar_needs_charge": "Вівтар потребує Уламки Безодні (%s/%s) або Ключ Безодні.",
+  "message.thevoidmen.altar_only_in_void": "Цей вівтар працює лише всередині виміру Безодні.",
+  "tooltip.thevoidmen.abyssal_key": "Використай на Вівтарі Повернення в Безодні, щоб відкрити шлях додому."
+}

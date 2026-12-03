@@ -1,0 +1,20 @@
+{
+  "creativetab.thevoidmen": "The Void Men",
+  "block.thevoidmen.void_stone": "Void Stone",
+  "block.thevoidmen.void_turf": "Void Turf",
+  "block.thevoidmen.void_crystal": "Void Crystal",
+  "block.thevoidmen.void_tendril": "Abyssal Tendril",
+  "block.thevoidmen.void_altar": "Void Return Altar",
+  "item.thevoidmen.void_shard": "Void Shard",
+  "item.thevoidmen.void_core": "Singularity Core",
+  "item.thevoidmen.abyssal_key": "Abyssal Key",
+  "item.thevoidmen.void_man_spawn_egg": "Void Man Spawn Egg",
+  "entity.thevoidmen.void_man": "The Void Man",
+  "biome.thevoidmen.void_islands": "The Void",
+  "message.thevoidmen.entered_void": "The bedrock is gone... You have fallen into The Void.",
+  "message.thevoidmen.returned_overworld": "The rift tears open, pulling you back to the Overworld.",
+  "message.thevoidmen.altar_charged": "Altar charged (%s/%s). Right-click when full to return.",
+  "message.thevoidmen.altar_needs_charge": "Void Altar requires %s/%s Void Shards or an Abyssal Key.",
+  "message.thevoidmen.altar_only_in_void": "This altar only resonates from inside The Void dimension.",
+  "tooltip.thevoidmen.abyssal_key": "Use on a Void Return Altar in The Void to tear open a path home."
+}
